@@ -12,7 +12,7 @@ Ikuti langkah-langkah di bawah ini untuk menjalankan aplikasi di komputer lokal 
 
 Buka terminal (Command Prompt atau PowerShell di VS Code) di dalam folder proyek ini, lalu jalankan perintah:
 
-``` python -m venv venv```
+```python -m venv venv```
 # Atau jika menggunakan MacOS/Linux: python3 -m venv venv
 
 
