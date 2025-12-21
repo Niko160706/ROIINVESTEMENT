@@ -8,7 +8,7 @@ Aplikasi ini bertujuan untuk membandingkan performa algoritma Iteratif dan Rekur
 
 Ikuti langkah-langkah di bawah ini untuk menjalankan aplikasi di laptop atau komputer. Disarankan menggunakan Virtual Environment agar instalasi library tidak mengganggu Python utama di laptop kita.
 
-1. Buat Virtual Environment
+**1. Buat Virtual Environment**
 
 Buka terminal (Command Prompt atau PowerShell di VS Code) di dalam folder proyek ini, lalu jalankan perintah:
 
@@ -21,7 +21,7 @@ Atau jika menggunakan MacOS/Linux:
 python3 -m venv venv
 ```
 
-2. Aktifkan Environment (Penting!)
+**2. Aktifkan Environment**
 
 Langkah ini wajib dilakukan sebelum menginstall library. Perintahnya berbeda tergantung sistem operasi yg di pakai:
 
@@ -39,7 +39,7 @@ source venv/bin/activate
 
 kalau berhasil, bakal muncul tulisan (venv) berwarna hijau di sebelah kiri baris perintah terminal.
 
-3. Install Dependencies
+**3. Install Dependencies**
 
 Setelah environment aktif (ada tanda (venv)), install library yang dibutuhkan (Streamlit, Pandas, Matplotlib):
 
@@ -47,7 +47,7 @@ Setelah environment aktif (ada tanda (venv)), install library yang dibutuhkan (S
 pip install streamlit pandas matplotlib
 ```
 
-4. Jalankan Aplikasi
+**4. Jalankan Aplikasi**
 
 Setelah instalasi selesai, jalankan aplikasi menggunakan perintah Streamlit:
 
