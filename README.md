@@ -6,7 +6,7 @@ Aplikasi ini bertujuan untuk membandingkan performa algoritma Iteratif dan Rekur
 
 ## Cara Menjalankan (Quick Start)
 
-Ikuti langkah-langkah di bawah ini untuk menjalankan aplikasi di komputer lokal Anda. Disarankan menggunakan Virtual Environment agar instalasi library tidak mengganggu Python utama di komputer Anda.
+Ikuti langkah-langkah di bawah ini untuk menjalankan aplikasi di laptop atau komputer. Disarankan menggunakan Virtual Environment agar instalasi library tidak mengganggu Python utama di laptop kita.
 
 1. Buat Virtual Environment
 
@@ -15,47 +15,45 @@ Buka terminal (Command Prompt atau PowerShell di VS Code) di dalam folder proyek
 ```bash 
 python -m venv venv
 ```
-# Atau jika menggunakan MacOS/Linux: python3 -m venv venv
+Atau jika menggunakan MacOS/Linux: 
 
+```bash
+python3 -m venv venv
+```
 
 2. Aktifkan Environment (Penting!)
 
-Langkah ini wajib dilakukan sebelum menginstall library. Perintahnya berbeda tergantung sistem operasi Anda:
+Langkah ini wajib dilakukan sebelum menginstall library. Perintahnya berbeda tergantung sistem operasi yg di pakai:
 
 Untuk Pengguna Windows:
 
+```bash
 venv\Scripts\activate
-
+```
 
 Untuk Pengguna MacOS / Linux:
 
+```bash
 source venv/bin/activate
+```
 
-
-Tanda Berhasil: Jika berhasil, akan muncul tulisan (venv) berwarna hijau di sebelah kiri baris perintah terminal Anda.
+kalau berhasil, bakal muncul tulisan (venv) berwarna hijau di sebelah kiri baris perintah terminal.
 
 3. Install Dependencies
 
 Setelah environment aktif (ada tanda (venv)), install library yang dibutuhkan (Streamlit, Pandas, Matplotlib):
 
+```bash
 pip install streamlit pandas matplotlib
-
+```
 
 4. Jalankan Aplikasi
 
 Setelah instalasi selesai, jalankan aplikasi menggunakan perintah Streamlit:
 
+```bash
 streamlit run main.py
+```
 
+Aplikasi akan otomatis terbuka di browser kita (biasanya di alamat http://localhost:8501).
 
-Aplikasi akan otomatis terbuka di browser Anda (biasanya di alamat http://localhost:8501).
-
-📂 Struktur File
-
-main.py: File utama aplikasi (berisi logika algoritma Iteratif, Rekursif, dan UI Streamlit).
-
-venv/: Folder environment (otomatis dibuat, jangan di-edit atau di-upload ke GitHub).
-
-README.md: Dokumentasi proyek ini.
-
-Dibuat untuk memenuhi Tugas Besar Algoritma & Kompleksitas.
