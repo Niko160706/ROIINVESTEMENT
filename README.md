@@ -44,7 +44,7 @@ kalau berhasil, bakal muncul tulisan (venv) berwarna hijau di sebelah kiri baris
 Setelah environment aktif (ada tanda (venv)), install library yang dibutuhkan (Streamlit, Pandas, Matplotlib):
 
 ```bash
-pip install streamlit pandas matplotlib
+pip install streamlit pandas
 ```
 
 **4. Jalankan Aplikasi**
